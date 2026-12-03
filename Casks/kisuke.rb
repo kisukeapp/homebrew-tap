@@ -1,13 +1,13 @@
 cask "kisuke" do
-  version "1.2.34"
+  version "1.2.36"
 
   on_arm do
-    sha256 "cf3edced04138231e208e28ebbc0e3e22d545e0237e3b12a0df5dacc7d51b483"
+    sha256 "99415bdb67173a4580621253b9ea96062b9557bdc0d7217d66c9e2e70d4f81fa"
     url "https://download.kisuke.dev/kisuke/#{version}/mac/arch_arm64/kisuke-#{version}-macos-arm64.dmg"
   end
 
   on_intel do
-    sha256 "e355cd8bba41a85230e49d528a904e5421274dc41502ed825a9349d89ac73f5b"
+    sha256 "59fa70990131f0479f741b7eb2aa63ba35e1ade35aa9c1504409016d26c7e73c"
     url "https://download.kisuke.dev/kisuke/#{version}/mac/arch_x86/kisuke-#{version}-macos-x64.dmg"
   end
 
